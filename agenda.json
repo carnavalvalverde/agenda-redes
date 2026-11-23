@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-20T17:30",
+ "actualizado": "2026-11-23T08:10",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -285,6 +285,21 @@
      "etiqueta": "Enlace de la pegatina",
      "texto": "https://play.carnavalverde.com/app"
     }
+   ]
+  },
+  {
+   "id": "2026-11-30-web-dominio",
+   "cuando": "2026-11-30T08:30",
+   "app": "Web",
+   "donde": [
+    "carnavalverde.com"
+   ],
+   "titulo": "Pasar la web nueva a carnavalverde.com y avisar a Claude",
+   "nota": "Hasta que no me confirmes que carnavalverde.com ya muestra la web nueva no programo el estreno de esta noche.",
+   "pasos": [
+    "Pasa la web nueva al dominio (con el chat de la web).",
+    "Abre carnavalverde.com en el móvil y en el ordenador y comprueba que sale la web nueva.",
+    "Escríbeme en el chat de redes: «web cambiada». Programo el reel de las 21:00 y te cargo aquí las historias y la bio."
    ]
   },
   {
