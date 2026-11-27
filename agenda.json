@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-23T09:00",
+ "actualizado": "2026-11-27T07:55",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -284,6 +284,38 @@
     {
      "etiqueta": "Enlace de la pegatina",
      "texto": "https://play.carnavalverde.com/app"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-28-play-google",
+   "cuando": "2026-11-28T13:05",
+   "app": "Play",
+   "donde": [
+    "Historia IG carnaval.verde"
+   ],
+   "titulo": "Historia «Ya puedes entrar con Google» con enlace (IG)",
+   "nota": "En Facebook ya está programada. Esto es solo Instagram. Súbela justo después de la de Los Reclutas.",
+   "pasos": [
+    "Guarda la imagen en el móvil.",
+    "Nueva historia en carnaval.verde → elige la imagen.",
+    "Pegatina «Enlace» → pega la URL → pon de texto «Actualizar la app» → colócala en el hueco de abajo.",
+    "Publica."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Enlace de la pegatina",
+     "texto": "https://play.carnavalverde.com/app"
+    },
+    {
+     "etiqueta": "Texto de la pegatina",
+     "texto": "Actualizar la app"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "Historia Google",
+     "fichero": "media/play_google_android.png"
     }
    ]
   },
