@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T17:40",
+  "actualizado": "2026-11-28T17:30",
   "tareas": [
     {
       "id": "2026-11-21-reel-play",
@@ -335,6 +335,28 @@
       ]
     },
     {
+      "id": "2026-11-30-templete-bio",
+      "cuando": "2026-11-30T09:30",
+      "app": "El Templete",
+      "donde": [
+        "Bio IG asocarnaval_eltemplete"
+      ],
+      "titulo": "Cambiar el enlace de la bio de Instagram a la votación del cartel",
+      "nota": "Tiene que estar antes de las 13:30, que sale el carrusel con «enlace en la bio».",
+      "pasos": [
+        "Abre Instagram con la cuenta asocarnaval_eltemplete → Editar perfil → Enlaces.",
+        "Apúntate el enlace que hay ahora (para volver a ponerlo cuando acabe la votación).",
+        "Pon el enlace de abajo y guarda.",
+        "Tócalo desde el perfil para comprobar que abre la página de votación."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Enlace de la bio",
+          "texto": "https://asociacioncarnavalvalverde.es/votacion-cartel-2027/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-web-bio",
       "cuando": "2026-11-30T10:00",
       "app": "Web",
@@ -356,6 +378,46 @@
         {
           "etiqueta": "Título del enlace",
           "texto": "Web CarnaVALverde"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-templete-wa1",
+      "cuando": "2026-11-30T10:00",
+      "app": "El Templete",
+      "donde": [
+        "WhatsApp · grupo de socios"
+      ],
+      "titulo": "WhatsApp socios: arranca la votación del cartel",
+      "pasos": [
+        "Abre el grupo de socios de WhatsApp.",
+        "Copia el texto de abajo tal cual y envíalo."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Mensaje",
+          "texto": "🗳️ ¡Arranca la votación del cartel del Carnaval 2027!\n\nYa podéis ver los 4 finalistas y votar vuestro favorito aquí 👇\nhttps://asociacioncarnavalvalverde.es/votacion-cartel-2027/\n\n✅ Entrad con vuestra cuenta de socio\n✅ Un voto por socio (y no se puede cambiar, así que miradlos bien)\n✅ Hasta el jueves 3 de diciembre a las 23:59\n\n🏆 El ganador se conoce el viernes 4.\n\n¿No recordáis la contraseña? En la misma página tenéis «¿Has olvidado tu contraseña?»."
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-templete-check",
+      "cuando": "2026-11-30T13:40",
+      "app": "El Templete",
+      "donde": [
+        "IG + FB El Templete"
+      ],
+      "titulo": "Comprobar que salieron el carrusel y la historia del cartel",
+      "nota": "Programados por Claude: carrusel 13:30 y historia con sticker «VOTA AQUÍ» 13:35, en IG y FB.",
+      "pasos": [
+        "Mira en Instagram y Facebook de El Templete que el carrusel tiene las 6 imágenes en orden.",
+        "Abre la historia y toca «VOTA AQUÍ»: tiene que abrir la página de votación.",
+        "Si la historia de IG salió sin sticker, bórrala y súbela a mano con la imagen 07 y el sticker de enlace (avísame y te la paso)."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Enlace del sticker",
+          "texto": "https://asociacioncarnavalvalverde.es/votacion-cartel-2027/"
         }
       ]
     },
@@ -434,6 +496,26 @@
         {
           "nombre": "Historia «¿Nos ayudas?» con enlace (IG)",
           "fichero": "media/web_h4_nosayudas.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-templete-wa2",
+      "cuando": "2026-12-03T12:00",
+      "app": "El Templete",
+      "donde": [
+        "WhatsApp · grupo de socios"
+      ],
+      "titulo": "WhatsApp socios: último día para votar el cartel",
+      "nota": "A las 12:05 sale sola la historia «Último día para votar» en IG y FB.",
+      "pasos": [
+        "Abre el grupo de socios de WhatsApp.",
+        "Copia el texto de abajo tal cual y envíalo."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Mensaje",
+          "texto": "⏰ ¡Último día para votar el cartel del Carnaval 2027!\n\nTenéis hasta hoy a las 23:59. Si aún no habéis votado, es un minuto 👇\nhttps://asociacioncarnavalvalverde.es/votacion-cartel-2027/\n\nMañana viernes conocemos el ganador 🏆"
         }
       ]
     },
