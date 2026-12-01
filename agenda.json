@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T17:30",
+  "actualizado": "2026-12-01T08:20",
   "tareas": [
     {
       "id": "2026-11-21-reel-play",
@@ -627,6 +627,53 @@
         {
           "etiqueta": "Texto encima del reel",
           "texto": "Pasillo Comedia (2001): el viejo Tiffany's, el Falla de nuestra vida 🎭 Escúchala en Play CarnaVALverde 👇"
+        },
+        {
+          "etiqueta": "Enlace de la pegatina",
+          "texto": "https://play.carnavalverde.com/app"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-templete-bio-vale",
+      "cuando": "2026-12-09T09:30",
+      "app": "El Templete",
+      "donde": [
+        "Bio IG asocarnaval_eltemplete"
+      ],
+      "titulo": "Cambiar el enlace de la bio de Instagram al vale regalo",
+      "nota": "Antes de las 13:30, que sale el post del vale con «Enlace en la bio».",
+      "pasos": [
+        "Instagram con la cuenta asocarnaval_eltemplete → Editar perfil → Enlaces.",
+        "Sustituye el enlace de la votación del cartel por el de abajo y guarda.",
+        "Tócalo desde el perfil para comprobar que abre la página del vale."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Enlace de la bio",
+          "texto": "https://asociacioncarnavalvalverde.es/producto/vale-regalo/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-letras3",
+      "cuando": "2026-12-12T13:00",
+      "app": "Play",
+      "donde": [
+        "Historia IG carnaval.verde",
+        "Historia FB CarnaVALverde"
+      ],
+      "titulo": "Compartir Letras con historia (El Tren de la Memoria) en historias",
+      "pasos": [
+        "Abre el reel del jueves 10 (El Tren de la Memoria) en Instagram → avión de papel → «Añadir a tu historia».",
+        "Escribe el texto de abajo encima del reel.",
+        "Pegatina «Enlace» con el enlace de Play, debajo del texto.",
+        "Publica. Haz lo mismo en la historia de Facebook de CarnaVALverde."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Texto encima del reel",
+          "texto": "El Tren de la Memoria (2007): un billete de vuelta a Valverde 🚂 Escúchala en Play CarnaVALverde 👇"
         },
         {
           "etiqueta": "Enlace de la pegatina",
