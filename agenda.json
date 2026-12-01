@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:00",
+ "actualizado": "2026-12-01T19:45",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -738,6 +738,31 @@
     "Acéptala desde las notificaciones de Instagram (y de Facebook si aparece). Así sale también en el perfil de CarnaVALverde."
    ],
    "textos": []
+  },
+  {
+   "id": "2026-12-19-play-share-l4",
+   "cuando": "2026-12-19T13:00",
+   "app": "Play",
+   "donde": [
+    "Historia IG carnaval.verde",
+    "Historia FB CarnaVALverde"
+   ],
+   "titulo": "Compartir Letras con historia #4 (Las Jamonzonas) en historias + enlace a Play",
+   "pasos": [
+    "Abre el reel de Las Jamonzonas (publicado el jueves 17 a las 21:00) en Instagram y pulsa el avión de papel → «Añadir a tu historia».",
+    "Añade la pegatina de enlace a https://play.carnavalverde.com/app con el texto de abajo.",
+    "Haz lo mismo en la historia de Facebook de CarnaVALverde."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Texto de la pegatina",
+     "texto": "ESCÚCHALA EN PLAY"
+    },
+    {
+     "etiqueta": "Texto encima del reel",
+     "texto": "1991: las primeras mujeres del concurso 💚"
+    }
+   ]
   },
   {
    "id": "2026-12-22-coplea-reel-ig-tiktok",
