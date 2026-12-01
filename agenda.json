@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T13:00",
+  "actualizado": "2026-12-01T14:30",
   "tareas": [
     {
       "id": "2026-11-21-reel-play",
@@ -721,6 +721,23 @@
         "Sube coplea-nochebuena.jpg (carpeta coplea\\marketing\\fin-de-ano) a la historia de Instagram de @coplea.app.",
         "Añade una música navideña suave de la biblioteca. Sin pegatinas ni enlace.",
         "Publica y haz lo mismo en la historia de Facebook de Coplea."
+      ],
+      "textos": []
+    },
+    {
+      "id": "2026-12-24-cv-nochebuena",
+      "cuando": "2026-12-24T13:00",
+      "app": "Play",
+      "donde": [
+        "Historia IG carnaval.verde",
+        "Historia FB CarnaVALverde"
+      ],
+      "titulo": "Historia de Nochebuena de CarnaVALverde (con música)",
+      "pasos": [
+        "La imagen del feed ya está programada a las 13:00 en IG y FB. Esto es solo la historia.",
+        "Sube 2-nochebuena-historia.jpg (carpeta nochebuena-24dic del zip piezas-24-31dic) a la historia de Instagram de carnaval.verde.",
+        "Añade una música navideña suave de la biblioteca. Sin pegatinas ni enlace.",
+        "Publica y haz lo mismo en la historia de Facebook de CarnaVALverde."
       ],
       "textos": []
     }
