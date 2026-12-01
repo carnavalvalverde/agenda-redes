@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T08:20",
+  "actualizado": "2026-12-01T13:00",
   "tareas": [
     {
       "id": "2026-11-21-reel-play",
@@ -680,20 +680,59 @@
           "texto": "https://play.carnavalverde.com/app"
         }
       ]
+    },
+    {
+      "id": "2026-12-22-coplea-reel-ig-tiktok",
+      "cuando": "2026-12-22T21:00",
+      "app": "Coplea",
+      "donde": [
+        "Reel IG @coplea.app",
+        "TikTok Coplea"
+      ],
+      "titulo": "Reel «Ensaya también en las fiestas» en Instagram y TikTok (con música)",
+      "pasos": [
+        "El de Facebook ya está programado (con la música «Christmas Piano»). Meta no deja poner música al de Instagram desde el ordenador, por eso este va desde la app.",
+        "Puedes hacerlo cualquier día antes: en la app de Instagram, nuevo reel → coplea-reel-fiestas.mp4 (carpeta coplea\\marketing\\fin-de-ano).",
+        "Añade una música suave de la biblioteca (por ejemplo «Christmas Piano», como en Facebook) y pon de portada coplea-reel-fiestas-portada.jpg.",
+        "Pega el texto de Instagram y en «Opciones avanzadas» prográmalo para el martes 22/12 a las 21:00.",
+        "En TikTok, el mismo vídeo con música suave y el texto de TikTok, a las 21:00 del 22/12."
+      ],
+      "textos": [
+        {
+          "etiqueta": "Texto Instagram",
+          "texto": "¿Te vas al pueblo estas fiestas? Los ensayos no se paran 🎄\n\nAntes de salir, descarga el repertorio en Coplea y ensaya sin cobertura: en el coche, en casa de la familia o donde estés. Con la letra delante y el audio de tu voz.\n\n🔒 Las letras y los audios van cifrados, solo los ve el grupo y el admin aprueba quién entra.\n\nDescárgala en coplea.es/app (enlace en la bio).\n\n#carnaval #ensayos #comparsa #chirigota #coro #cuarteto #navidad #coplea"
+        },
+        {
+          "etiqueta": "Texto TikTok",
+          "texto": "¿Al pueblo por Navidad? Descarga el repertorio y ensaya sin cobertura 🎄🎶 Letras y audios cifrados, solo para tu agrupación. Coplea, en el enlace del perfil.\n#carnaval #ensayos #chirigota #comparsa #navidad #coplea"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-coplea-nochebuena",
+      "cuando": "2026-12-24T13:00",
+      "app": "Coplea",
+      "donde": [
+        "Historia IG @coplea.app",
+        "Historia FB Coplea"
+      ],
+      "titulo": "Historia de Nochebuena de Coplea (con música)",
+      "pasos": [
+        "Sube coplea-nochebuena.jpg (carpeta coplea\\marketing\\fin-de-ano) a la historia de Instagram de @coplea.app.",
+        "Añade una música navideña suave de la biblioteca. Sin pegatinas ni enlace.",
+        "Publica y haz lo mismo en la historia de Facebook de Coplea."
+      ],
+      "textos": []
     }
   ],
   "pendientes": [
-    {
-      "id": "p-letras2",
-      "texto": "Pásame la letra de Letras con historia #2 (jueves 3/12, 21:00)."
-    },
     {
       "id": "p-noticia",
       "texto": "¿Te escribo la noticia «Dos apps para vivir el carnaval todo el año» para las dos webs?"
     },
     {
-      "id": "p-google",
-      "texto": "¿Estará publicada la entrada con Google en Android para el 8/12? Si no, cambio esa pieza por una de Coplea."
+      "id": "p-acordes",
+      "texto": "Arreglo de los acordes que cortan palabras: tiene que estar publicado en las dos tiendas antes del miércoles 16/12. Si no, retraso lo del 19/12."
     }
   ],
   "version": 1
