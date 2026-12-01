@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T19:45",
+ "actualizado": "2026-12-01T20:00",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -840,6 +840,31 @@
     {
      "etiqueta": "Mensaje",
      "texto": "🎄 ¡Feliz Navidad, familia carnavalera!\n\nDesde la Junta de El Templete queremos daros las gracias por un año en el que habéis estado ahí: en el concurso de coplas, eligiendo el cartel y empujando para que nuestro carnaval siga creciendo.\n\nQue paséis unos días muy felices con los vuestros, y que el 2027 venga cargado de coplas 🎶\n\n¡Nos vemos en febrero! 🎭💚"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-play-share-l5",
+   "cuando": "2026-12-26T13:00",
+   "app": "Play",
+   "donde": [
+    "Historia IG carnaval.verde",
+    "Historia FB CarnaVALverde"
+   ],
+   "titulo": "Compartir Letras con historia #5 (Los despistados, «Cádiz es la madre») en historias + enlace a Play",
+   "pasos": [
+    "Abre el reel de Los despistados (publicado el miércoles 23 a las 21:00) en Instagram y pulsa el avión de papel → «Añadir a tu historia».",
+    "Añade la pegatina de enlace a https://play.carnavalverde.com/app con el texto de abajo.",
+    "Haz lo mismo en la historia de Facebook de CarnaVALverde."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Texto de la pegatina",
+     "texto": "ESCÚCHALA EN PLAY"
+    },
+    {
+     "etiqueta": "Texto encima del reel",
+     "texto": "2008: la respuesta de Valverde al Falla 😏"
     }
    ]
   }
