@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T20:00",
+ "actualizado": "2026-12-04T08:55",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -605,6 +605,26 @@
     {
      "nombre": "Historia del coche",
      "fichero": "media/historia_coche.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-tpl-whatsapp-cartel",
+   "cuando": "2026-12-04T20:30",
+   "app": "El Templete",
+   "donde": [
+    "WhatsApp de socios"
+   ],
+   "titulo": "WhatsApp a socios: primicia del cartel ganador 2027",
+   "pasos": [
+    "Antes de las 21:00, que es cuando sale en redes (el post y la historia ya están programados).",
+    "Adjunta la imagen cartel-ganador-2027_post-1080x1350.jpg (Dropbox, «Asociación El Templete/Cartel ganador 2027»).",
+    "Pega el mensaje de abajo como texto de la imagen y envíalo al grupo de socios."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Mensaje",
+     "texto": "🏆 *¡EN PRIMICIA PARA LOS SOCIOS!*\n\nYa tenemos cartel del Carnaval de Valverde del Camino 2027 🎭\n\nVosotros lo habéis elegido: el *cartel A*, obra de *Daniela Castilla Garrido*, se lleva el *54,5 %* de los votos.\n\nHa votado el 73 % de los socios que podían votar. ¡Muchas gracias por participar! 💚💛\n\nEsta noche a las 21:00 lo presentamos en redes. Hasta entonces, es solo nuestro 🤫"
     }
    ]
   },
