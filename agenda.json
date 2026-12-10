@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T10:15",
+ "actualizado": "2026-12-10T09:30",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -893,6 +893,142 @@
      "texto": "2008: la respuesta de Valverde al Falla 😏"
     }
    ]
+  },
+  {
+   "id": "2027-01-05-coplea-reel-codigo",
+   "cuando": "2027-01-05T21:00",
+   "app": "Coplea",
+   "donde": [
+    "Reel IG @coplea.app",
+    "TikTok Coplea",
+    "Historia IG @coplea.app"
+   ],
+   "titulo": "Reel «Invita con un código» en Instagram y TikTok (con música) + compartirlo en historia IG",
+   "pasos": [
+    "En Facebook ya sale solo a las 21:00 (con música de la biblioteca). La historia con enlace de las 21:05 también está programada en IG y FB.",
+    "Instagram: sube el vídeo como reel, pon la portada adjunta, pega el texto IG y añade música suave de la biblioteca (el vídeo no lleva sonido). Publícalo a las 21:00.",
+    "TikTok: sube el mismo vídeo con la portada, pega el texto TikTok y añade música suave. Publícalo a las 21:00.",
+    "Hacia las 21:10, en Instagram: avión de papel del reel → «Añadir a tu historia» (es la pegatina «Nueva publicación» con el reel)."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Texto Instagram",
+     "texto": "Mañana es Reyes: que tu agrupación entre en Coplea antes del primer ensayo 👑\n\n1️⃣ Genera un código y elige cuánto dura y cuántas personas pueden usarlo.\n2️⃣ Compártelo por el grupo de WhatsApp de la agrupación.\n3️⃣ Tus componentes lo escriben en «Unirme con un código».\n4️⃣ Tú decides quién entra: hasta que lo aceptas, no ve nada del grupo.\n\n🔒 Las letras y los audios van cifrados, solo los ve el grupo y el admin aprueba quién entra.\n\nDescárgala en coplea.es/app (enlace en la bio).\n\n#carnaval #carnaval2027 #comparsa #chirigota #coro #cuarteto #ensayos #coplea"
+    },
+    {
+     "etiqueta": "Texto TikTok",
+     "texto": "Mañana es Reyes 👑 Mete a toda tu agrupación en Coplea con un código y decide tú quién entra. Letras y audios cifrados, solo para el grupo. Enlace en el perfil.\n#carnaval #carnaval2027 #chirigota #comparsa #ensayos #coplea"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-reel-codigo.mp4",
+     "fichero": "media/coplea-reel-codigo.mp4"
+    },
+    {
+     "nombre": "coplea-reel-codigo-portada.jpg",
+     "fichero": "media/coplea-reel-codigo-portada.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-12-coplea-share-voces",
+   "cuando": "2027-01-12T21:10",
+   "app": "Coplea",
+   "donde": [
+    "Historia IG @coplea.app"
+   ],
+   "titulo": "Compartir el carrusel «Ensaya tu voz» en historia IG",
+   "pasos": [
+    "El carrusel (21:00) y la historia con enlace (21:05) salen solos en IG y FB.",
+    "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala."
+   ]
+  },
+  {
+   "id": "2027-01-16-coplea-encuestas",
+   "cuando": "2027-01-16T13:00",
+   "app": "Coplea",
+   "donde": [
+    "Historias IG @coplea.app",
+    "Historias FB Coplea"
+   ],
+   "titulo": "2 historias con encuesta y deslizador (Pregunta del sábado)",
+   "pasos": [
+    "Sube las 2 imágenes adjuntas, en este orden, en historias de IG y de FB. La pegatina va encima del recuadro claro del centro, tapándolo.",
+    "Historia 1: pegatina ENCUESTA «¿Cuántos ensayos a la semana?» con las opciones «1» / «2» / «3 o más».",
+    "Historia 2: pegatina DESLIZADOR con emoji 🎶 y la pregunta «¿Cuánto te lo sabes?».",
+    "En FB, si no hay encuesta en historias, súbelas igual y que respondan por mensaje."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Encuesta (historia 1)",
+     "texto": "¿Cuántos ensayos a la semana?\n1 / 2 / 3 o más"
+    },
+    {
+     "etiqueta": "Deslizador (historia 2)",
+     "texto": "¿Cuánto te lo sabes? 🎶"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-ene-16-encuesta-1.jpg",
+     "fichero": "media/coplea-ene-16-encuesta-1.jpg"
+    },
+    {
+     "nombre": "coplea-ene-16-encuesta-2.jpg",
+     "fichero": "media/coplea-ene-16-encuesta-2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-19-coplea-reel-letras",
+   "cuando": "2027-01-19T21:00",
+   "app": "Coplea",
+   "donde": [
+    "Reel IG @coplea.app",
+    "TikTok Coplea",
+    "Historia IG @coplea.app"
+   ],
+   "titulo": "Reel «Apréndete las letras» en Instagram y TikTok (con música) + compartirlo en historia IG",
+   "pasos": [
+    "En Facebook ya sale solo a las 21:00 (con música de la biblioteca). La historia con enlace de las 21:05 también está programada en IG y FB.",
+    "Instagram: sube el vídeo como reel, pon la portada adjunta, pega el texto IG y añade música suave de la biblioteca (el vídeo no lleva sonido). Publícalo a las 21:00.",
+    "TikTok: sube el mismo vídeo con la portada, pega el texto TikTok y añade música suave. Publícalo a las 21:00.",
+    "Hacia las 21:10, en Instagram: avión de papel del reel → «Añadir a tu historia» (es la pegatina «Nueva publicación» con el reel)."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Texto Instagram",
+     "texto": "¿Todavía no te sabes las letras? Tranquilo, que hay truco 🎧\n\n📋 Haz una lista con las piezas que más te cuestan y ordénalas a tu gusto.\n🔁 Ponla en bucle o en aleatorio.\n📱 Sigue sonando con el móvil bloqueado: en el coche, andando o haciendo la comida.\n✨ Y con la letra sincronizada, la línea que suena se resalta sola.\n\n🔒 Las letras y los audios van cifrados, solo los ve el grupo y el admin aprueba quién entra.\n\nDescárgala en coplea.es/app (enlace en la bio).\n\n#carnaval #carnaval2027 #comparsa #chirigota #coro #cuarteto #ensayos #coplea"
+    },
+    {
+     "etiqueta": "Texto TikTok",
+     "texto": "¿Aún no te sabes las letras? 🎧 Lista de repaso, en bucle y con el móvil bloqueado. Así se aprenden en el coche. Coplea, enlace en el perfil.\n#carnaval #carnaval2027 #chirigota #comparsa #ensayos #coplea"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-reel-letras.mp4",
+     "fichero": "media/coplea-reel-letras.mp4"
+    },
+    {
+     "nombre": "coplea-reel-letras-portada.jpg",
+     "fichero": "media/coplea-reel-letras-portada.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-26-coplea-share-recta",
+   "cuando": "2027-01-26T21:10",
+   "app": "Coplea",
+   "donde": [
+    "Historia IG @coplea.app"
+   ],
+   "titulo": "Compartir el carrusel «Recta final» en historia IG",
+   "pasos": [
+    "El carrusel (21:00) y la historia con enlace (21:05) salen solos en IG y FB.",
+    "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala."
+   ]
   }
  ],
  "pendientes": [
@@ -901,5 +1037,5 @@
    "texto": "Arreglo de los acordes que cortan palabras: tiene que estar publicado en las dos tiendas antes del miércoles 16/12. Si no, retraso lo del 19/12."
   }
  ],
- "version": 1
+ "version": 2
 }
