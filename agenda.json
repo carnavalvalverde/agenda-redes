@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T09:30",
+ "actualizado": "2026-12-16T09:35",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -1031,11 +1031,6 @@
    ]
   }
  ],
- "pendientes": [
-  {
-   "id": "p-acordes",
-   "texto": "Arreglo de los acordes que cortan palabras: tiene que estar publicado en las dos tiendas antes del miércoles 16/12. Si no, retraso lo del 19/12."
-  }
- ],
- "version": 2
+ "pendientes": [],
+ "version": 3
 }
