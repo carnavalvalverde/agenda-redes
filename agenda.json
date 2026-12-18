@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:10",
+ "actualizado": "2026-12-18T08:40",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -938,6 +938,64 @@
    ]
   },
   {
+   "id": "2027-01-02-play-charla1-youtube",
+   "cuando": "2027-01-02T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 1 en YouTube y Play: Javi Macías (Peña Colorete) (sale el lunes 4 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 1 y prográmala para el lunes 4 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 1. Javi Macías (Peña Colorete) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Primera de las 9 Charlas carnavaleras de CarnaVALverde 2027. Javi Macías, de la Peña Colorete, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 1. Javi Macías (Peña Colorete)"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-05-play-charla2-youtube",
+   "cuando": "2027-01-05T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 2 en YouTube y Play: Sánchez «El taxista» (Boto de plata 2027) (sale el jueves 7 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 2 y prográmala para el jueves 7 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 2. Sánchez «El taxista» (Boto de plata 2027) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Segunda de las 9 Charlas carnavaleras de CarnaVALverde 2027. Sánchez «El taxista», Boto de plata 2027, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 2. Sánchez «El taxista» (Boto de plata 2027)"
+    }
+   ]
+  },
+  {
    "id": "2027-01-05-coplea-reel-codigo",
    "cuando": "2027-01-05T21:00",
    "app": "Coplea",
@@ -975,6 +1033,94 @@
    ]
   },
   {
+   "id": "2027-01-08-play-charla3-youtube",
+   "cuando": "2027-01-08T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 3 en YouTube y Play: Ángel Carrero (Peña Curtidores) (sale el sábado 9 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 3 y prográmala para el sábado 9 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 3. Ángel Carrero (Peña Curtidores) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Tercera de las 9 Charlas carnavaleras de CarnaVALverde 2027. Ángel Carrero, de la Peña Curtidores, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 3. Ángel Carrero (Peña Curtidores)"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-09-play-charla4-youtube",
+   "cuando": "2027-01-09T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 4 en YouTube y Play: Víctor Parra y José Antonio Moya (Peña Pejigueras) (sale el lunes 11 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 4 y prográmala para el lunes 11 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 4. Víctor Parra y José Antonio Moya (Peña Pejigueras) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Cuarta de las 9 Charlas carnavaleras de CarnaVALverde 2027. Víctor Parra y José Antonio Moya, de la Peña Pejigueras, nos cuentan la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 4. Víctor Parra y José Antonio Moya (Peña Pejigueras)"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-12-play-charla5-youtube",
+   "cuando": "2027-01-12T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 5 en YouTube y Play: Carlos Llanes y [SEGUNDO INVITADO] (Peña Garrapata) (sale el miércoles 13 de enero, 21:00)",
+   "pasos": [
+    "OJO: falta el nombre del invitado; cámbialo en el título y la descripción antes de subir.",
+    "Sube a YouTube la charla 5 y prográmala para el miércoles 13 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 5. Carlos Llanes y [SEGUNDO INVITADO] (Peña Garrapata) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Quinta de las 9 Charlas carnavaleras de CarnaVALverde 2027. Carlos Llanes y [SEGUNDO INVITADO], de la Peña Garrapata, nos cuentan la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 5. Carlos Llanes y [SEGUNDO INVITADO] (Peña Garrapata)"
+    }
+   ]
+  },
+  {
    "id": "2027-01-12-coplea-share-voces",
    "cuando": "2027-01-12T21:10",
    "app": "Coplea",
@@ -985,6 +1131,64 @@
    "pasos": [
     "El carrusel (21:00) y la historia con enlace (21:05) salen solos en IG y FB.",
     "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala."
+   ]
+  },
+  {
+   "id": "2027-01-14-play-charla6-youtube",
+   "cuando": "2027-01-14T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 6 en YouTube y Play: José Ángel Garrido (Peña Nos sigue picando) (sale el viernes 15 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 6 y prográmala para el viernes 15 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 6. José Ángel Garrido (Peña Nos sigue picando) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Sexta de las 9 Charlas carnavaleras de CarnaVALverde 2027. José Ángel Garrido, de la Peña Nos sigue picando, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 6. José Ángel Garrido (Peña Nos sigue picando)"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-16-play-charla7-youtube",
+   "cuando": "2027-01-16T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 7 en YouTube y Play: Pepe Mantero (Peña Chiriparsa) (sale el lunes 18 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 7 y prográmala para el lunes 18 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 7. Pepe Mantero (Peña Chiriparsa) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Séptima de las 9 Charlas carnavaleras de CarnaVALverde 2027. Pepe Mantero, de la Peña Chiriparsa, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 7. Pepe Mantero (Peña Chiriparsa)"
+    }
    ]
   },
   {
@@ -1020,6 +1224,36 @@
     {
      "nombre": "coplea-ene-16-encuesta-2.jpg",
      "fichero": "media/coplea-ene-16-encuesta-2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-19-play-charla8-youtube",
+   "cuando": "2027-01-19T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 8 en YouTube y Play: [INVITADO] (Peña Nuestro Principio) (sale el miércoles 20 de enero, 21:00)",
+   "pasos": [
+    "OJO: falta el nombre del invitado; cámbialo en el título y la descripción antes de subir.",
+    "Sube a YouTube la charla 8 y prográmala para el miércoles 20 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 8. [INVITADO] (Peña Nuestro Principio) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Octava de las 9 Charlas carnavaleras de CarnaVALverde 2027. [INVITADO], de la Peña Nuestro Principio, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 8. [INVITADO] (Peña Nuestro Principio)"
     }
    ]
   },
@@ -1061,6 +1295,35 @@
    ]
   },
   {
+   "id": "2027-01-21-play-charla9-youtube",
+   "cuando": "2027-01-21T10:00",
+   "app": "Play",
+   "donde": [
+    "YouTube CarnaVALverde",
+    "Play (podcast)"
+   ],
+   "titulo": "Programar charla 9 en YouTube y Play: Fran Martín (Peña Sin Sombrero) (sale el viernes 22 de enero, 21:00)",
+   "pasos": [
+    "Sube a YouTube la charla 9 y prográmala para el viernes 22 de enero a las 21:00, con el título y la descripción de abajo.",
+    "Sube el mp3 a Play como podcast para la misma hora, con el título de abajo.",
+    "Pásame el enlace del vídeo de YouTube (ya lo da al programarlo) para dejar programada la historia con enlace de esa noche."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Título YouTube",
+     "texto": "Charlas carnavaleras 2027 · 9. Fran Martín (Peña Sin Sombrero) | CarnaVALverde"
+    },
+    {
+     "etiqueta": "Descripción YouTube",
+     "texto": "Novena de las 9 Charlas carnavaleras de CarnaVALverde 2027. Fran Martín, de la Peña Sin Sombrero, nos cuenta la historia de su carnaval y su visión del carnaval de hoy.\n\n🎧 También en podcast en Play CarnaVALverde: https://play.carnavalverde.com/app\n🎭 El archivo del Carnaval de Valverde del Camino: https://carnavalverde.com\n\n#CarnavalDeValverde #ValverdeDelCamino #CharlasCarnavaleras #CarnaVALverde"
+    },
+    {
+     "etiqueta": "Título del podcast en Play",
+     "texto": "Charlas carnavaleras 2027 · 9. Fran Martín (Peña Sin Sombrero)"
+    }
+   ]
+  },
+  {
    "id": "2027-01-26-coplea-share-recta",
    "cuando": "2027-01-26T21:10",
    "app": "Coplea",
@@ -1075,5 +1338,5 @@
   }
  ],
  "pendientes": [],
- "version": 5
+ "version": 6
 }
