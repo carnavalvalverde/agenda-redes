@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T19:20",
+ "actualizado": "2026-12-18T08:10",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -766,6 +766,49 @@
    "textos": []
   },
   {
+   "id": "2026-12-18-tpl-bio-socios",
+   "cuando": "2026-12-18T20:45",
+   "app": "El Templete",
+   "donde": [
+    "Bio IG asocarnaval_eltemplete"
+   ],
+   "titulo": "Poner el enlace de /socios/ en la bio de IG (antes del post de abonos)",
+   "pasos": [
+    "El post de las 21:00 dice «enlace en la bio»: comprueba que la bio de IG tiene este enlace (puede ir junto a los demás)."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Enlace",
+     "texto": "https://asociacioncarnavalvalverde.es/socios/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-tpl-whatsapp-abonos",
+   "cuando": "2026-12-18T21:15",
+   "app": "El Templete",
+   "donde": [
+    "WhatsApp de socios"
+   ],
+   "titulo": "WhatsApp a socios: 100 abonos reservados para socios",
+   "pasos": [
+    "El post (21:00) y la historia con «HAZTE SOCIO» (21:05) salen solos en IG y FB.",
+    "Manda al grupo de socios la imagen adjunta y el mensaje."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Mensaje",
+     "texto": "🎟️ Novedad para vosotros: este año hay 100 abonos del concurso reservados para los socios, una semana antes de la venta normal, para que no tengáis que hacer cola.\n\nCómo va:\n1️⃣ Lo pides en la web, junto a tu acompañante. Un abono por socio. Ojo: tu acompañante también tiene que ser socio; si no lo es, no puede sacarlo por aquí.\n2️⃣ Si lo pedimos más de 100, se hace un sorteo.\n3️⃣ A quien le toque elige su butaca antes que el resto y saca su abono sin colas.\n\nEl precio es el mismo que en la venta normal: lo que tenéis es prioridad.\n\nTodavía no está abierto: os avisamos por aquí del día para pedirlo. 💚"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "abonos_socios_post.jpg",
+     "fichero": "media/abonos_socios_post.jpg"
+    }
+   ]
+  },
+  {
    "id": "2026-12-19-play-share-l4",
    "cuando": "2026-12-19T13:00",
    "app": "Play",
@@ -1032,5 +1075,5 @@
   }
  ],
  "pendientes": [],
- "version": 4
+ "version": 5
 }
