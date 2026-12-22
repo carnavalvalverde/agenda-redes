@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:40",
+ "actualizado": "2026-12-22T23:20",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -844,8 +844,8 @@
    "titulo": "Reel «Ensaya también en las fiestas» en Instagram y TikTok (con música)",
    "pasos": [
     "El de Facebook ya está programado (con la música «Christmas Piano»). Meta no deja poner música al de Instagram desde el ordenador, por eso este va desde la app.",
-    "Puedes hacerlo cualquier día antes: en la app de Instagram, nuevo reel → coplea-reel-fiestas.mp4 (carpeta coplea\\marketing\\fin-de-ano).",
-    "Añade una música suave de la biblioteca (por ejemplo «Christmas Piano», como en Facebook) y pon de portada coplea-reel-fiestas-portada.jpg.",
+    "Puedes hacerlo cualquier día antes: en la app de Instagram, nuevo reel → el vídeo de abajo (guárdalo en el móvil con el botón).",
+    "Añade una música suave de la biblioteca (por ejemplo «Christmas Piano», como en Facebook) y pon de portada la imagen de abajo.",
     "Pega el texto de Instagram y en «Opciones avanzadas» prográmalo para el martes 22/12 a las 21:00.",
     "En TikTok, el mismo vídeo con música suave y el texto de TikTok, a las 21:00 del 22/12."
    ],
@@ -857,6 +857,16 @@
     {
      "etiqueta": "Texto TikTok",
      "texto": "¿Al pueblo por Navidad? Descarga el repertorio y ensaya sin cobertura 🎄🎶 Letras y audios cifrados, solo para tu agrupación. Coplea, en el enlace del perfil.\n#carnaval #ensayos #chirigota #comparsa #navidad #coplea"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-reel-fiestas.mp4",
+     "fichero": "media/coplea-reel-fiestas.mp4"
+    },
+    {
+     "nombre": "coplea-reel-fiestas-portada.jpg",
+     "fichero": "media/coplea-reel-fiestas-portada.jpg"
     }
    ]
   },
@@ -906,11 +916,17 @@
    ],
    "titulo": "Historia de Nochebuena de Coplea (con música)",
    "pasos": [
-    "Sube coplea-nochebuena.jpg (carpeta coplea\\marketing\\fin-de-ano) a la historia de Instagram de @coplea.app.",
+    "Guarda la imagen de abajo y súbela a la historia de Instagram de @coplea.app.",
     "Añade una música navideña suave de la biblioteca. Sin pegatinas ni enlace.",
     "Publica y haz lo mismo en la historia de Facebook de Coplea."
    ],
-   "textos": []
+   "textos": [],
+   "archivos": [
+    {
+     "nombre": "coplea-nochebuena.jpg",
+     "fichero": "media/coplea-nochebuena.jpg"
+    }
+   ]
   },
   {
    "id": "2026-12-26-play-share-l5",
@@ -1338,5 +1354,5 @@
   }
  ],
  "pendientes": [],
- "version": 6
+ "version": 7
 }
