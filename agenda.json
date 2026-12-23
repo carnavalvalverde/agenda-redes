@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T08:40",
+ "actualizado": "2026-12-23T14:35",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -880,12 +880,18 @@
    "titulo": "WhatsApp a socios: felicitación de Navidad",
    "pasos": [
     "La imagen del feed y la historia ya salen solas a las 13:00.",
-    "Copia el mensaje y envíalo al grupo/lista de socios."
+    "Guarda la imagen de abajo, copia el mensaje y envíalo todo al grupo/lista de socios."
    ],
    "textos": [
     {
      "etiqueta": "Mensaje",
      "texto": "🎄 ¡Feliz Navidad, familia carnavalera!\n\nDesde la Junta de El Templete queremos daros las gracias por un año en el que habéis estado ahí: en el concurso de coplas, eligiendo el cartel y empujando para que nuestro carnaval siga creciendo.\n\nQue paséis unos días muy felices con los vuestros, y que el 2027 venga cargado de coplas 🎶\n\n¡Nos vemos en febrero! 🎭💚"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "templete_felicitacion_navidad.jpg",
+     "fichero": "media/templete_felicitacion_navidad.jpg"
     }
    ]
   },
@@ -900,11 +906,17 @@
    "titulo": "Historia de Nochebuena de CarnaVALverde (con música)",
    "pasos": [
     "La imagen del feed ya está programada a las 13:00 en IG y FB. Esto es solo la historia.",
-    "Sube 2-nochebuena-historia.jpg (carpeta nochebuena-24dic del zip piezas-24-31dic) a la historia de Instagram de carnaval.verde.",
+    "Guarda la imagen de abajo y súbela a la historia de Instagram de carnaval.verde.",
     "Añade una música navideña suave de la biblioteca. Sin pegatinas ni enlace.",
     "Publica y haz lo mismo en la historia de Facebook de CarnaVALverde."
    ],
-   "textos": []
+   "textos": [],
+   "archivos": [
+    {
+     "nombre": "carnavalverde_nochebuena_historia.jpg",
+     "fichero": "media/carnavalverde_nochebuena_historia.jpg"
+    }
+   ]
   },
   {
    "id": "2026-12-24-coplea-nochebuena",
@@ -940,7 +952,8 @@
    "pasos": [
     "Abre el reel de Los despistados (publicado el miércoles 23 a las 21:00) en Instagram y pulsa el avión de papel → «Añadir a tu historia».",
     "Añade la pegatina de enlace a https://play.carnavalverde.com/app con el texto de abajo.",
-    "Haz lo mismo en la historia de Facebook de CarnaVALverde."
+    "Haz lo mismo en la historia de Facebook de CarnaVALverde.",
+    "La imagen de abajo es la portada del reel: úsala solo si no te deja compartir el reel en la historia."
    ],
    "textos": [
     {
@@ -950,6 +963,12 @@
     {
      "etiqueta": "Texto encima del reel",
      "texto": "2008: la respuesta de Valverde al Falla 😏"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "letras5_los_despistados_portada.jpg",
+     "fichero": "media/letras5_los_despistados_portada.jpg"
     }
    ]
   },
@@ -1146,7 +1165,14 @@
    "titulo": "Compartir el carrusel «Ensaya tu voz» en historia IG",
    "pasos": [
     "El carrusel (21:00) y la historia con enlace (21:05) salen solos en IG y FB.",
-    "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala."
+    "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala.",
+    "La imagen de abajo es la primera del carrusel: úsala solo si no te deja compartirlo en la historia."
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-ene-12-voces-1.jpg",
+     "fichero": "media/coplea-ene-12-voces-1.jpg"
+    }
    ]
   },
   {
@@ -1381,10 +1407,17 @@
    "titulo": "Compartir el carrusel «Recta final» en historia IG",
    "pasos": [
     "El carrusel (21:00) y la historia con enlace (21:05) salen solos en IG y FB.",
-    "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala."
+    "Abre el carrusel en Instagram → avión de papel → «Añadir a tu historia» (pegatina «Nueva publicación») y publícala.",
+    "La imagen de abajo es la primera del carrusel: úsala solo si no te deja compartirlo en la historia."
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-ene-26-recta-1.jpg",
+     "fichero": "media/coplea-ene-26-recta-1.jpg"
+    }
    ]
   }
  ],
  "pendientes": [],
- "version": 8
+ "version": 9
 }
