@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T08:25",
+ "actualizado": "2026-12-23T08:40",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -1341,7 +1341,7 @@
   },
   {
    "id": "2027-01-23-coplea-resena",
-   "cuando": "2027-01-23T13:10",
+   "cuando": "2027-01-23T15:10",
    "app": "Coplea",
    "donde": [
     "Historia IG @coplea.app",
@@ -1349,7 +1349,7 @@
    ],
    "titulo": "Historia con la reseña de Fran en Google Play",
    "pasos": [
-    "Va detrás de las dos historias de seguridad de las 13:00.",
+    "Va detrás de las dos historias de seguridad de las 15:00.",
     "Guarda la imagen de abajo y súbela a la historia de Instagram de @coplea.app.",
     "Añade la pegatina «Enlace» con el enlace y el texto de abajo. Colócala centrada, justo debajo de «Descárgala en coplea.es/app».",
     "Publica y haz lo mismo en la historia de Facebook de Coplea."
@@ -1386,5 +1386,5 @@
   }
  ],
  "pendientes": [],
- "version": 7
+ "version": 8
 }
