@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:20",
+ "actualizado": "2026-12-23T08:25",
  "tareas": [
   {
    "id": "2026-11-21-reel-play",
@@ -1336,6 +1336,38 @@
     {
      "etiqueta": "Título del podcast en Play",
      "texto": "Charlas carnavaleras 2027 · 9. Fran Martín (Peña Sin Sombrero)"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-23-coplea-resena",
+   "cuando": "2027-01-23T13:10",
+   "app": "Coplea",
+   "donde": [
+    "Historia IG @coplea.app",
+    "Historia FB Coplea"
+   ],
+   "titulo": "Historia con la reseña de Fran en Google Play",
+   "pasos": [
+    "Va detrás de las dos historias de seguridad de las 13:00.",
+    "Guarda la imagen de abajo y súbela a la historia de Instagram de @coplea.app.",
+    "Añade la pegatina «Enlace» con el enlace y el texto de abajo. Colócala centrada, justo debajo de «Descárgala en coplea.es/app».",
+    "Publica y haz lo mismo en la historia de Facebook de Coplea."
+   ],
+   "textos": [
+    {
+     "etiqueta": "Enlace de la pegatina",
+     "texto": "https://coplea.es/app"
+    },
+    {
+     "etiqueta": "Texto de la pegatina",
+     "texto": "Descargar Coplea"
+    }
+   ],
+   "archivos": [
+    {
+     "nombre": "coplea-ene-23-historia-3-resena.jpg",
+     "fichero": "media/coplea-ene-23-historia-3-resena.jpg"
     }
    ]
   },
